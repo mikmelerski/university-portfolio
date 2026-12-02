@@ -27,3 +27,4 @@ The proposal aims to investigate whether AI models used in chest X-ray interpret
 ### Module: Effective Research & Professional Practice
 ### Type: Research Proposal
 ### Research Area: XAI in Medical Imaging
+### Focus: XAI, Model Robustness and Reliable AI in Medical Imaging

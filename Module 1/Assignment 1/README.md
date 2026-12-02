@@ -25,3 +25,4 @@ While deep learning offers significant opportunities to advance medical imaging,
 ### Module: Effective Research & Professional Practice
 ### Type: Literature Review
 ### Topic: Deep Learning in Medical Imaging: A Groundbreaking Invention with Problematic Nature
+### Focus: Deep Learning Applications, Medical Imaging and AI Challenges in Healthcare
