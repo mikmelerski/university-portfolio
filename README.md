@@ -10,7 +10,7 @@ This repository showcases my academic assignments, research, and technical proje
 
 ## 👨‍⚕️ About Me 
 
-My professional journey began in healthcare, where I completed a Bachelor of Science in Paramedicine at the unviersity in Poland. This gave me first hand insight into healthcare delivery, clinical environments, patient pathways, and the operational challenges faced by healthcare services.
+My professional journey began in healthcare, where I completed a Bachelor of Science in Paramedicine at the university in Poland. This gave me first hand insight into healthcare delivery, clinical environments, patient pathways, and the operational challenges faced by healthcare services.
 
 I am now combining this healthcare background with technical and analytical expertise.
 
@@ -42,50 +42,50 @@ Currently working in data analytics within an international technology and consu
 ## 📚 MSc Modules & Areas of Study
 My postgraduate programme covers a broad range of technical and analytical disciplines.
 
-1. Effective Research & Professional Practice
+1. EFFECTIVE RESEARCH & PROFESSIONAL PRACTICE
 - State-of-the-art research and literature reviews
 - Research methodologies and proposal development
 - Academic writing and professional practices
 
 
-2. Big Data Analytics
+2. BIG DATA ANALYTICS
 - Tools and techniques for analysing large and complex datasets
 - Large-scale data processing and interpretation
 - Extracting meaningful insights from high-volume data
 
 
-3. Data Visualisation
+3. DATA VISUALISATION
 - Principles and layers of data visualisation
 - Static and interactive visualisations
 - Web-based dashboards and visual analytics
 
 
-4. Databases for Large Datasets
+4. DATABASES FOR LARGE DATASETS
 - Database technologies and architectures
 - Managing and querying large datasets
 - Tools and technologies for large-scale database systems
 
 
-5. Data Analysis & Statistics
+5. DATA ANALYSIS & STATISTICS
 - Advanced statistical concepts and analytical techniques
 - Algorithm development and implementation
 - Statistical programming using SAS
 - Industry collaboration and potential SAS certification
 
-6. Data Mining
+6. DATA MINING
 - Knowledge discovery and pattern recognition
 - Machine learning and statistical data mining techniques
 - Extracting useful information from large datasets
 
 
-7. Case Studies in Data Analytics & AI
+7. CASE STUDIES IN DATA ANALYTICS & AI
 - Expert systems and fuzzy systems
 - Evolutionary computing
 - Time series analysis
 - Practical applications of data analytics and artificial intelligence
 
 
-8. Machine Learning
+8. MACHINE LEARNING
 - Machine learning fundamentals and predictive modelling
 - Supervised and unsupervised learning
 - Neural networks and deep learning
